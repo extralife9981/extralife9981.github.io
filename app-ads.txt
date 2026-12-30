@@ -1,0 +1,6 @@
+# app-ads.txt template for SubGuard (com.extralab.subguard)
+# 1. Host this file at the root of your Play Console developer website domain:
+#    https://<your-domain>/app-ads.txt (e.g. https://<username>.github.io/app-ads.txt)
+# 2. Replace pub-0000000000000000 below with your own AdMob Publisher ID from:
+#    AdMob Console -> Settings -> Account Information -> Publisher ID
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
